@@ -94,11 +94,11 @@ Distributed ride management system built with Java networking and multithreading
 **Tech:** Java • Socket Programming • Concurrency
 
 ---
-
 ## 📊 GitHub Analytics
 
 <h2 align="center">📊 GitHub Analytics</h2>
 
+<!-- Profile Overview -->
 <p align="center">
   <img
     src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abrom-code&theme=tokyonight"
@@ -106,25 +106,11 @@ Distributed ride management system built with Java networking and multithreading
   />
 </p>
 
+<!-- Streak Stats -->
 <p align="center">
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Abrom-code&theme=tokyonight"
-    width="45%"
-  />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Abrom-code&theme=tokyonight"
-    width="45%"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abrom-code&theme=tokyonight"
-    width="45%"
-  />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Abrom-code&theme=tokyonight&utcOffset=3"
-    width="45%"
+    src="https://streak-stats.demolab.com?user=Abrom-code&theme=tokyonight&hide_border=false"
+    width="95%"
   />
 </p>
 
